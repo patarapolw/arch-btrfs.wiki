@@ -6,6 +6,10 @@ Also, you need to modify GRUB options a bit.
 
 Snapper will over-snapshot to include temporary folders as well. This can be fixed with mounting. Also, you wouldn't want virtualized drives in your snapshot.
 
+## Copy-On-Write (COW)
+
+I would also set virtualized drives and caches as nodatacow.
+
 ## Snapper and Home folder
 
 `snapper -c home create-config` works in this case as well; however, you can't really rollback.
